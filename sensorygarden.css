@@ -1,0 +1,1816 @@
+/* Sensory Garden case study styles */
+
+.sensory-case-study {
+  --sensory-font-heading: 'Source Code Pro', monospace;
+  --sensory-font-body: 'Inter', sans-serif;
+  --sensory-color-accent: #91F778;
+  --sensory-color-heading: #e2e2e2;
+  --sensory-color-body: #a9a9a9;
+  --sensory-color-intro: #ccc;
+  --sensory-color-caption: #b8b8b8;
+  --sensory-size-h1: 42px;
+  --sensory-size-h2: 30px;
+  --sensory-size-h3: 21px;
+  --sensory-size-h4: 16px;
+  --sensory-size-body: 15px;
+  --sensory-size-intro: 18px;
+  --sensory-size-caption: 13px;
+  --sensory-weight-regular: 400;
+  --sensory-weight-bold: 700;
+  --sensory-leading-h1: 1.2;
+  --sensory-leading-h2: 1.3;
+  --sensory-leading-h3: 1.4;
+  --sensory-leading-h4: 1.5;
+  --sensory-leading-body: 1.55;
+  --sensory-leading-intro: 1.7;
+  --sensory-leading-caption: 1.5;
+  background-color: #1A1A1A;
+  padding: 50px 20px 30px;
+}
+
+header {
+  border-bottom: 1px solid rgba(145, 247, 120, 0.3);
+}
+
+.sensory-hero {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: block;
+}
+
+.sensory-hero-copy {
+  max-width: 1100px;
+  min-width: 0;
+  text-align: left;
+}
+
+.sensory-hero h1 {
+  margin: 0 0 12px;
+  text-align: center;
+}
+
+.sensory-category {
+  margin: 0 0 24px;
+  color: #91F778;
+  font-size: 16px;
+  font-weight: 700;
+  text-align: center;
+}
+
+.sensory-hero-copy .sensory-intro {
+  max-width: 800px;
+  margin-inline: auto;
+  text-align: left;
+}
+
+.sensory-hero-gallery {
+  width: 100%;
+  margin-top: 32px;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scrollbar-width: none;
+  cursor: grab;
+  -webkit-overflow-scrolling: touch;
+  touch-action: pan-x;
+}
+
+.sensory-hero-gallery::-webkit-scrollbar {
+  display: none;
+}
+
+.sensory-hero-gallery.is-dragging {
+  cursor: grabbing;
+  user-select: none;
+}
+
+.sensory-hero-gallery-track {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  width: max-content;
+}
+
+.sensory-hero-gallery-item {
+  flex: 0 0 auto;
+  height: 380px;
+  margin: 0;
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+.sensory-hero-gallery-link,
+.sensory-hero-gallery-link img {
+  display: block;
+  height: 100%;
+  width: auto;
+  border-radius: 12px;
+}
+
+.sensory-hero-gallery-link {
+  overflow: hidden;
+}
+
+.sensory-hero-gallery-link img {
+  object-fit: contain;
+  object-position: center;
+}
+
+.sensory-hero-gallery-controls {
+  display: grid;
+  grid-template-columns: 1fr 36px 36px;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  margin-top: 16px;
+}
+
+.sensory-hero-gallery-progress {
+  height: 3px;
+  overflow: hidden;
+  border-radius: 999px;
+  background: rgba(145, 247, 120, 0.18);
+}
+
+.sensory-hero-gallery-progress-fill {
+  width: 0%;
+  height: 100%;
+  border-radius: 999px;
+  background: #91F778;
+  transform-origin: left center;
+  transition: width 180ms ease;
+}
+
+.sensory-hero-gallery-arrow {
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  border: 1px solid rgba(145, 247, 120, 0.35);
+  border-radius: 50%;
+  background: transparent;
+  color: #91F778;
+  font-family: var(--sensory-font-heading);
+  font-size: 16px;
+  line-height: 34px;
+  cursor: pointer;
+  transition: background 180ms ease, color 180ms ease;
+}
+
+.sensory-hero-gallery-arrow:hover,
+.sensory-hero-gallery-arrow:focus-visible {
+  background: #91F778;
+  color: #1A1A1A;
+}
+
+body.sensory-lightbox-open {
+  overflow: hidden;
+}
+
+.sensory-lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  padding: 48px;
+  background: rgba(10, 10, 10, 0.94);
+}
+
+.sensory-lightbox.is-open {
+  display: flex;
+}
+
+.sensory-lightbox-image {
+  display: block;
+  max-width: 92vw;
+  max-height: 88vh;
+  width: auto;
+  height: auto;
+  border-radius: 12px;
+  object-fit: contain;
+}
+
+.sensory-lightbox-close {
+  position: absolute;
+  top: 20px;
+  right: 24px;
+  width: 44px;
+  height: 44px;
+  border: 0;
+  border-radius: 50%;
+  background: #91F778;
+  color: #1A1A1A;
+  font-family: 'Inter', sans-serif;
+  font-size: 30px;
+  line-height: 44px;
+  cursor: pointer;
+}
+
+.sensory-placeholder {
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: left;
+}
+
+.sensory-media {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  min-height: 0;
+  margin: 0;
+  padding: 24px;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px dashed rgba(145, 247, 120, 0.38);
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.04);
+  color: rgba(255, 255, 255, 0.58);
+  text-align: center;
+  font-family: 'Inter', sans-serif;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.sensory-media figcaption {
+  max-width: 32ch;
+}
+
+.sensory-media > img {
+  display: block;
+  width: 100%;
+  max-width: 600px;
+  height: auto;
+  object-fit: contain;
+  border-radius: 12px;
+}
+
+.sensory-hero-media {
+  min-height: 340px;
+  aspect-ratio: 16 / 10;
+}
+
+.sensory-section {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 64px 0 0;
+}
+
+.sensory-section h2 {
+  margin: 0 0 20px;
+}
+
+.sensory-brief h2 {
+  text-align: center;
+}
+
+.sensory-brief-intro {
+  max-width: 900px;
+  margin-right: auto;
+  margin-left: auto;
+  text-align: left;
+}
+
+.sensory-brief-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+  max-width: 900px;
+  margin: 28px auto 0;
+}
+
+.sensory-brief-block {
+  min-width: 0;
+  padding: 24px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.045);
+  text-align: left;
+}
+
+.sensory-brief-block h3 {
+  margin: 0 0 12px;
+}
+
+.sensory-brief-block .sensory-placeholder {
+  max-width: none;
+}
+
+.sensory-brief-divider {
+  width: 100%;
+  max-width: 900px;
+  height: 0;
+  margin: 32px auto 0;
+  border: 0;
+  border-top: 1px solid #383838;
+}
+
+.sensory-interviews-divider {
+  margin-top: 32px;
+}
+
+.sensory-section.sensory-interviews {
+  padding-top: 32px;
+  padding-bottom: 16px;
+}
+
+.sensory-interviews h2 {
+  text-align: center;
+}
+
+.sensory-interviews-intro {
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.interview-group {
+  max-width: 900px;
+  margin: 28px auto 0;
+}
+
+.interview-owner-group {
+  margin-top: 28px;
+}
+
+.metaphors-group {
+  margin-top: 64px;
+}
+
+.sensory-case-study .sensory-interviews .interview-group-title {
+  margin: 0 0 16px;
+}
+
+.interview-group-description {
+  max-width: 760px;
+  margin: 0;
+  text-align: left;
+}
+
+.interview-findings-list {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  column-gap: 24px;
+  row-gap: 10px;
+  margin: 14px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.interview-findings-list li {
+  position: relative;
+  min-width: 0;
+  padding-left: 16px;
+  text-align: left;
+}
+
+.interview-findings-list li::before {
+  position: absolute;
+  top: 0.62em;
+  left: 0;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: #91F778;
+  content: "";
+}
+
+.architect-interview-layout {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  gap: 24px;
+  margin-top: 18px;
+}
+
+.architect-interview-left-column {
+  min-width: 0;
+}
+
+.architect-interview-photo {
+  min-width: 0;
+  margin: 0;
+}
+
+.architect-interview-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+}
+
+.architect-interview-photo figcaption {
+  margin-top: 8px;
+  text-align: left;
+}
+
+.interview-key-insights-title {
+  margin: 28px 0 0;
+}
+
+.architect-key-insights {
+  grid-template-columns: 1fr;
+  row-gap: 12px;
+  margin-top: 12px;
+}
+
+.interview-group-divider {
+  width: 100%;
+  max-width: 900px;
+  height: 0;
+  margin: 28px auto 0;
+  border: 0;
+  border-top: 1px solid #383838;
+}
+
+.graffiti-wall-results {
+  display: grid;
+  gap: 24px;
+  margin-top: 22px;
+}
+
+.graffiti-wall-result {
+  min-width: 0;
+  margin: 0;
+}
+
+.graffiti-wall-result h4 {
+  margin: 0 0 6px;
+  color: #d9d9d9;
+  font-family: 'Source Code Pro', monospace;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.5;
+  text-align: left;
+}
+
+.graffiti-wall-image-scroll {
+  width: 100%;
+}
+
+.graffiti-wall-image-scroll img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+}
+
+.graffiti-key-findings-title {
+  margin-top: 16px;
+}
+
+.graffiti-key-findings {
+  grid-template-columns: 1fr;
+  row-gap: 10px;
+  margin-top: 10px;
+}
+
+.research-editorial-subsection {
+  max-width: 900px;
+  margin: 64px auto 0;
+}
+
+.prototype-subsection > .observations-subsection-title {
+  margin: 0 0 16px;
+}
+
+.prototype-description-group > .interview-group-description + .interview-group-description {
+  margin-top: 8px;
+}
+
+.research-stage-divider {
+  margin-top: 32px;
+}
+
+.observations-divider {
+  margin-top: 32px;
+}
+
+.sensory-section.sensory-observations {
+  padding-top: 32px;
+}
+
+.sensory-observations > h2 {
+  text-align: center;
+}
+
+.sensory-observation-subsection + .sensory-observation-subsection {
+  margin-top: 64px;
+}
+
+.sensory-exploration {
+  max-width: 900px;
+  margin-right: auto;
+  margin-left: auto;
+}
+
+.sensory-case-study .sensory-observations .observations-subsection-title {
+  margin: 0 0 16px;
+}
+
+.research-synthesis-section,
+.design-vision-goals-main-section,
+.ideation-concept-main-section {
+  padding-top: 32px;
+}
+
+.research-synthesis-section > h2,
+.design-vision-goals-main-section > h2,
+.ideation-concept-main-section > h2 {
+  text-align: center;
+}
+
+.research-synthesis-section > .research-editorial-subsection,
+.design-vision-goals-main-section > .research-editorial-subsection {
+  margin-right: auto;
+  margin-left: auto;
+}
+
+.research-synthesis-section > .research-synthesis {
+  margin-top: 0;
+}
+
+.research-synthesis-section > .final-insights-section {
+  margin-top: 48px;
+}
+
+.design-vision-goals-main-section > .design-vision-goals-section {
+  margin-top: 0;
+}
+
+.sensory-case-study .research-synthesis-section .interview-group-title {
+  margin: 0 0 16px;
+}
+
+.research-timeline-figure.synthesis-wall-figure {
+  width: 100%;
+  margin: 32px 0 0;
+}
+
+.final-insights-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 32px;
+  row-gap: 26px;
+  margin: 24px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.final-insights-list li {
+  display: grid;
+  grid-template-columns: 28px minmax(0, 1fr);
+  align-items: start;
+  gap: 10px;
+  min-width: 0;
+}
+
+.final-insights-list li > div {
+  min-width: 0;
+  text-align: left;
+}
+
+.final-insight-number {
+  color: #91F778;
+  font-family: 'Source Code Pro', monospace;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.5;
+  text-align: left;
+}
+
+.final-insights-list h4 {
+  margin: 0 0 6px;
+}
+
+.final-insights-list p {
+  margin: 0;
+  text-align: left;
+}
+
+.ideation-concept-main-section > .ideation-brainstorming {
+  margin-top: 0;
+}
+
+.ideation-brainstorming > .observations-subsection-title {
+  margin: 0 0 16px;
+}
+
+.ideation-explored-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 32px;
+  row-gap: 26px;
+  margin: 32px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.ideation-explored-list li {
+  display: grid;
+  grid-template-columns: 28px minmax(0, 1fr);
+  align-items: start;
+  gap: 10px;
+  min-width: 0;
+}
+
+.ideation-explored-list li > div {
+  min-width: 0;
+  text-align: left;
+}
+
+.ideation-explored-list h4 {
+  margin: 0 0 6px;
+}
+
+.ideation-explored-list p {
+  margin: 0;
+  text-align: left;
+}
+
+.ideation-process-reflection {
+  margin: 32px 0 0;
+  text-align: left;
+}
+
+.design-content-subheading {
+  margin-top: 40px;
+  margin-bottom: 16px;
+}
+
+.design-vision-subheading {
+  margin-top: 0;
+}
+
+.design-goals-subheading {
+  margin-top: 40px;
+}
+
+.design-goals-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 32px;
+  row-gap: 24px;
+  margin: 18px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.design-goals-list li {
+  display: grid;
+  grid-template-columns: 16px minmax(0, 1fr);
+  align-items: start;
+  gap: 10px;
+  min-width: 0;
+  text-align: left;
+}
+
+.design-goals-list svg {
+  display: block;
+  width: 16px;
+  height: 16px;
+  margin-top: 3px;
+  fill: none;
+  stroke: #91F778;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 2;
+}
+
+.sensory-research-setup h2 {
+  text-align: center;
+}
+
+.research-setup-subtitle {
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.research-setup-timeline {
+  position: relative;
+  max-width: 980px;
+  box-sizing: border-box;
+  margin: 32px auto 0;
+  padding: 0 52px 0 28px;
+  list-style: none;
+}
+
+.research-setup-timeline::before {
+  position: absolute;
+  top: 8px;
+  bottom: 8px;
+  left: 4px;
+  width: 1px;
+  background: rgba(145, 247, 120, 0.5);
+  content: "";
+}
+
+.research-setup-step {
+  position: relative;
+  min-width: 0;
+}
+
+.research-setup-step + .research-setup-step {
+  margin-top: 28px;
+}
+
+.research-setup-heading {
+  position: relative;
+  margin: 0 0 10px;
+}
+
+.research-setup-heading::before {
+  position: absolute;
+  top: 0.45em;
+  left: -28px;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: #91F778;
+  content: "";
+}
+
+.research-setup-number {
+  color: #91F778;
+}
+
+.research-setup-copy p {
+  margin: 0;
+  text-align: left;
+}
+
+.research-setup-copy p + p {
+  margin-top: 8px;
+}
+
+.research-methods {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px 12px;
+  margin: 14px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.sensory-case-study .research-methods li {
+  min-width: 0;
+  padding: 11px 14px;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.035);
+  color: #d9d9d9;
+  font-family: var(--sensory-font-body);
+  font-size: 14px;
+  font-weight: var(--sensory-weight-regular);
+  line-height: 1.45;
+}
+
+.sensory-research,
+.sensory-process {
+  padding-top: 76px;
+}
+
+.sensory-media-grid,
+.sensory-insight-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+  gap: 24px;
+  margin-top: 32px;
+}
+
+.prototype-website-gallery {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.prototype-sensor-gallery {
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+}
+
+.research-timeline-figure.prototype-plantbed-figure {
+  width: 100%;
+  max-width: 400px;
+  margin: 32px auto 0;
+}
+
+.sensory-final-logo {
+  display: block;
+  width: 100%;
+  max-width: 280px;
+  height: auto;
+  margin: 0 auto 24px;
+}
+
+.research-editorial-subsection.sensory-final-content {
+  margin: 0 auto;
+}
+
+.sensory-final-content > .observations-subsection-title {
+  margin: 40px 0 16px;
+}
+
+.sensory-zones-layout {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: center;
+  gap: 32px;
+}
+
+.sensory-zones-layout > .research-timeline-figure {
+  width: 100%;
+  margin: 0;
+}
+
+.sensory-zone-list {
+  display: grid;
+  gap: 18px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.sensory-zone-item {
+  min-width: 0;
+}
+
+.sensory-zone-heading {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.sensory-zone-heading h4 {
+  margin: 0;
+}
+
+.sensory-zone-indicator {
+  flex: 0 0 10px;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
+.sensory-zone-item p {
+  margin: 6px 0 0;
+}
+
+.sensory-zone-smell .sensory-zone-indicator {
+  background-color: #B5C9A3;
+}
+
+.sensory-case-study .sensory-zone-smell .sensory-zone-heading h4 {
+  color: #B5C9A3;
+}
+
+.sensory-zone-touch .sensory-zone-indicator {
+  background-color: #A9C6D9;
+}
+
+.sensory-case-study .sensory-zone-touch .sensory-zone-heading h4 {
+  color: #A9C6D9;
+}
+
+.sensory-zone-sound .sensory-zone-indicator {
+  background-color: #DCC89D;
+}
+
+.sensory-case-study .sensory-zone-sound .sensory-zone-heading h4 {
+  color: #DCC89D;
+}
+
+.sensory-zone-taste .sensory-zone-indicator {
+  background-color: #C5B3DA;
+}
+
+.sensory-case-study .sensory-zone-taste .sensory-zone-heading h4 {
+  color: #C5B3DA;
+}
+
+.sensory-zone-sight .sensory-zone-indicator {
+  background-color: #DDB4A3;
+}
+
+.sensory-case-study .sensory-zone-sight .sensory-zone-heading h4 {
+  color: #DDB4A3;
+}
+
+.sensory-final-model-layout {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  gap: 32px;
+  margin-top: 32px;
+}
+
+.sensory-final-model-main {
+  width: 100%;
+  margin: 0;
+}
+
+.sensory-final-model-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-content: start;
+  gap: 24px;
+}
+
+.sensory-final-model-photo {
+  min-width: 0;
+  margin: 0;
+}
+
+.sensory-final-model-grid .sensory-image-link {
+  aspect-ratio: 10 / 13;
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+.sensory-final-model-grid .sensory-image-link img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.sensory-case-study .sensory-final-model-grid .sensory-final-model-photo figcaption {
+  margin: 8px 0 0;
+  font-family: var(--sensory-font-heading);
+  font-size: var(--sensory-size-caption);
+  font-weight: var(--sensory-weight-bold);
+  line-height: var(--sensory-leading-caption);
+  text-align: left;
+}
+
+.sensory-case-study .sensory-final-model-grid .sensory-zone-smell figcaption {
+  color: #B5C9A3;
+}
+
+.sensory-case-study .sensory-final-model-grid .sensory-zone-touch figcaption {
+  color: #A9C6D9;
+}
+
+.sensory-case-study .sensory-final-model-grid .sensory-zone-taste figcaption {
+  color: #C5B3DA;
+}
+
+.sensory-case-study .sensory-final-model-grid .sensory-zone-sight figcaption {
+  color: #DDB4A3;
+}
+
+.sensory-research-evidence {
+  margin-top: 32px;
+}
+
+.research-subheading {
+  display: none;
+}
+
+.research-figure {
+  margin: 0;
+  width: 100%;
+}
+
+.research-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.research-summary {
+  padding-top: 0;
+  text-align: left;
+}
+
+.research-summary h3 {
+  margin: 0 0 8px;
+}
+
+.research-timeline {
+  position: relative;
+  max-width: 980px;
+  box-sizing: border-box;
+  margin: 28px auto 0;
+  padding: 0 0 0 28px;
+  list-style: none;
+}
+
+.research-timeline::before {
+  position: absolute;
+  top: 10px;
+  bottom: 8px;
+  left: 4px;
+  width: 1px;
+  background: rgba(145, 247, 120, 0.55);
+  content: "";
+}
+
+.research-timeline-stage {
+  position: relative;
+}
+
+.research-timeline-stage + .research-timeline-stage {
+  margin-top: 30px;
+}
+
+.research-timeline-heading {
+  position: relative;
+  margin: 0 0 10px;
+}
+
+.sensory-case-study .research-setup-heading,
+.sensory-case-study .research-timeline-heading {
+  color: #d9d9d9;
+  font-family: var(--sensory-font-heading);
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.5;
+  text-align: left;
+}
+
+.research-timeline-heading::before {
+  position: absolute;
+  top: 0.45em;
+  left: -28px;
+  width: 9px;
+  height: 9px;
+  border: 0;
+  border-radius: 50%;
+  background: #91F778;
+  content: "";
+}
+
+.research-timeline-number {
+  color: #91F778;
+}
+
+.research-timeline-figure {
+  max-width: 100%;
+  margin: 0;
+  text-align: left;
+}
+
+.ideation-brainstorming .ideation-brainstorming-image {
+  display: block;
+  width: 100%;
+  margin: 24px 0 0;
+}
+
+.ideation-focus-group {
+  margin-top: 64px;
+}
+
+.ideation-focus-group > .observations-subsection-title {
+  margin: 0 0 16px;
+}
+
+.ideation-focus-group .ideation-focus-group-image {
+  display: block;
+  width: 100%;
+  margin: 24px 0 0;
+}
+
+.ideation-focus-group-outcome {
+  margin: 32px 0 0;
+  text-align: left;
+}
+
+.ideation-random-association {
+  margin-top: 64px;
+}
+
+.ideation-random-association > .observations-subsection-title {
+  margin: 0 0 16px;
+}
+
+.ideation-random-association .ideation-random-association-image {
+  display: block;
+  width: 100%;
+  margin: 24px 0 0;
+}
+
+.ideation-random-association-outcome {
+  margin: 32px 0 0;
+  text-align: left;
+}
+
+.ideation-dwi-toolkit {
+  margin-top: 64px;
+}
+
+.ideation-dwi-toolkit > .observations-subsection-title {
+  margin: 0 0 16px;
+}
+
+.ideation-dwi-toolkit .ideation-dwi-toolkit-image {
+  display: block;
+  width: 100%;
+  margin: 24px 0 0;
+}
+
+.ideation-dwi-toolkit-image a {
+  display: block;
+  width: 100%;
+}
+
+.ideation-dwi-toolkit-outcome {
+  margin: 32px 0 0;
+  text-align: left;
+}
+
+.ideation-collage,
+.ideation-flexible-modelling {
+  margin-top: 64px;
+}
+
+.ideation-collage > .observations-subsection-title,
+.ideation-flexible-modelling > .observations-subsection-title {
+  margin: 0 0 16px;
+}
+
+.ideation-collage .ideation-collage-image,
+.ideation-flexible-modelling .ideation-flexible-modelling-image {
+  display: block;
+  width: 100%;
+  margin: 24px 0 0;
+}
+
+.ideation-collage-outcome,
+.ideation-flexible-modelling-outcome {
+  margin: 32px 0 0;
+  text-align: left;
+}
+
+.concept-development-section > h2 {
+  text-align: center;
+}
+
+.concept-development-intro {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.concept-development-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 28px;
+  max-width: 900px;
+  margin: 32px auto 0;
+}
+
+.concept-development-item {
+  min-width: 0;
+}
+
+.concept-development-item-heading {
+  display: grid;
+  grid-template-rows: auto 22px;
+  row-gap: 8px;
+}
+
+.concept-development-item-heading > .observations-subsection-title,
+.concept-selection-title {
+  margin: 0 0 12px;
+}
+
+.concept-development-item-heading > .observations-subsection-title {
+  margin: 0;
+}
+
+.concept-selected-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  width: max-content;
+  max-width: 100%;
+  min-height: 22px;
+  box-sizing: border-box;
+  margin: 0;
+  padding: 2px 8px;
+  border: 1px solid #91F778;
+  border-radius: 999px;
+  background: transparent;
+  color: #91F778;
+  font-family: 'Source Code Pro', monospace;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 16px;
+  text-align: left;
+}
+
+.concept-selected-label svg {
+  width: 12px;
+  height: 12px;
+  flex: 0 0 12px;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.5;
+}
+
+.concept-development-poster {
+  width: 100%;
+  margin: 16px 0 0;
+}
+
+.sensory-case-study .concept-selection-title {
+  max-width: 900px;
+  margin: 40px auto 16px;
+}
+
+.research-timeline-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 0 auto;
+  border-radius: 12px;
+}
+
+.sensory-image-link {
+  display: block;
+  width: 100%;
+}
+
+.prototype-gallery-4x3 .sensory-image-link {
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+}
+
+.prototype-gallery-4x3 .sensory-image-link img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.research-observation-image {
+  width: 48%;
+  max-width: 480px;
+}
+
+.research-behavioural-map-image {
+  width: 68%;
+  max-width: 680px;
+}
+
+.research-timeline-figure figcaption {
+  margin-top: 8px;
+  text-align: left;
+}
+
+.location-label {
+  margin: 0 0 16px;
+  color: #999999;
+  font-family: 'Source Code Pro', monospace;
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  line-height: 1.4;
+  text-transform: uppercase;
+}
+
+.exploration-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+  max-width: 900px;
+  margin: 32px auto 0;
+}
+
+.exploration-item {
+  min-width: 0;
+}
+
+.exploration-image {
+  width: 100%;
+  height: 200px;
+  box-sizing: border-box;
+  margin: 0 0 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+  border: 1px dashed rgba(145, 247, 120, 0.38);
+  background: rgba(255, 255, 255, 0.04);
+  color: rgba(255, 255, 255, 0.58);
+  font-family: 'Inter', sans-serif;
+  font-size: 14px;
+  text-align: center;
+}
+
+.exploration-photo {
+  display: block;
+  border: 0;
+  object-fit: cover;
+}
+
+.exploration-grid .exploration-photo {
+  height: auto;
+  aspect-ratio: 1 / 1;
+  margin-bottom: 8px;
+}
+
+.exploration-photo-delft {
+  object-position: center center;
+}
+
+.exploration-photo-zuiderpark {
+  object-position: center 45%;
+}
+
+.exploration-item h3 {
+  margin: 0 0 10px;
+  text-align: left;
+}
+
+.exploration-item p {
+  margin: 0;
+  text-align: left;
+}
+
+.exploration-inspiration {
+  display: grid;
+  grid-template-columns: minmax(0, 220px) minmax(0, 1fr);
+  align-items: center;
+  gap: 24px;
+  max-width: 760px;
+  margin: 32px auto 0;
+}
+
+.exploration-inspiration .exploration-image {
+  height: 150px;
+  margin: 0;
+}
+
+.exploration-inspiration .inspiration-label {
+  margin: 0 0 8px;
+}
+
+.sensory-case-study .sensory-exploration .exploration-item .location-label {
+  margin: 0 0 16px;
+  text-align: left;
+}
+
+.sensory-research-grid .sensory-media,
+.sensory-process-grid .sensory-media {
+  aspect-ratio: 4 / 3;
+}
+
+.sensory-insight {
+  min-width: 0;
+  min-height: 190px;
+  padding: 24px;
+  border-left: 2px solid rgba(145, 247, 120, 0.5);
+  background: rgba(255, 255, 255, 0.035);
+}
+
+.sensory-insight h3 {
+  margin: 0 0 16px;
+}
+
+.sensory-findings-grid .sensory-insight {
+  min-height: 0;
+  box-sizing: border-box;
+  padding: 14px 0 0;
+  border: 0;
+  border-top: 1px solid #91F778;
+  border-radius: 0;
+  background: transparent;
+  text-align: left;
+}
+
+.sensory-section.sensory-discoveries-section {
+  padding-top: 24px;
+}
+
+.sensory-findings-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  column-gap: 32px;
+  row-gap: 28px;
+  grid-auto-rows: 1fr;
+  margin-top: 0;
+}
+
+.sensory-finding-label {
+  margin: 0 0 12px;
+  color: #91F778;
+  font-family: 'Source Code Pro', monospace;
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  line-height: 1.4;
+  text-align: left;
+}
+
+.sensory-findings-grid .sensory-insight h3 {
+  margin: 0 0 8px;
+  text-align: left;
+}
+
+.sensory-findings-grid .sensory-insight > p:not(.sensory-finding-label) {
+  margin: 0;
+  text-align: left;
+}
+
+.sensory-final-grid {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 360px), 1fr));
+}
+
+.sensory-final-grid .sensory-media {
+  aspect-ratio: 16 / 10;
+}
+
+.sensory-reflection {
+  padding-bottom: 24px;
+}
+
+.sensory-reflection .research-editorial-subsection {
+  margin-top: 0;
+  text-align: left;
+}
+
+.sensory-reflection .research-editorial-subsection p {
+  margin: 0 0 20px;
+}
+
+.button-container {
+  margin: 30px 20px 60px;
+  text-align: center;
+}
+
+.back-button {
+  display: inline-block;
+  padding: 10px 20px;
+  border: 2px solid #91F778;
+  border-radius: 8px;
+  background: #91F778;
+  color: #111;
+  font-family: 'Source Code Pro', monospace;
+  font-size: 18px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: all 0.3s ease-in-out;
+}
+
+.back-button:hover {
+  background: #111;
+  color: #91F778;
+}
+
+footer {
+  position: relative;
+  overflow: hidden;
+  background-color: rgba(10, 10, 10, 0.9);
+  color: rgba(255, 255, 255, 0.92);
+  padding: 20px;
+  text-align: center;
+  border-top: 2px solid rgba(145, 247, 120, 0.3);
+}
+
+footer::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: url('Images/Slime3png.png');
+  background-position: center bottom;
+  background-repeat: no-repeat;
+  background-size: cover;
+  filter: blur(5px);
+  opacity: 0.55;
+  transform: scale(1.08);
+}
+
+footer p {
+  position: relative;
+  z-index: 1;
+  font-weight: 700;
+  font-size: 18px;
+  margin: 0;
+}
+
+.sensory-case-study h1 {
+  color: var(--sensory-color-accent);
+  font-family: var(--sensory-font-heading);
+  font-size: var(--sensory-size-h1);
+  font-weight: var(--sensory-weight-bold);
+  line-height: var(--sensory-leading-h1);
+  letter-spacing: normal;
+}
+
+.sensory-case-study .sensory-section > h2 {
+  color: var(--sensory-color-accent);
+  font-family: var(--sensory-font-heading);
+  font-size: var(--sensory-size-h2);
+  font-weight: var(--sensory-weight-bold);
+  line-height: var(--sensory-leading-h2);
+  letter-spacing: normal;
+  text-align: center;
+}
+
+.sensory-case-study h3:not(.research-setup-heading),
+.sensory-case-study .sensory-observations .observations-subsection-title,
+.sensory-case-study .sensory-interviews .interview-group-title,
+.sensory-case-study .research-synthesis-section .interview-group-title {
+  color: var(--sensory-color-heading);
+  font-family: var(--sensory-font-heading);
+  font-size: var(--sensory-size-h3);
+  font-weight: var(--sensory-weight-bold);
+  line-height: var(--sensory-leading-h3);
+  letter-spacing: normal;
+  text-align: left;
+}
+
+.sensory-case-study h4:not(.research-timeline-heading),
+.sensory-case-study .interview-key-insights-title {
+  color: var(--sensory-color-heading);
+  font-family: var(--sensory-font-heading);
+  font-size: var(--sensory-size-h4);
+  font-weight: var(--sensory-weight-bold);
+  line-height: var(--sensory-leading-h4);
+  letter-spacing: normal;
+  text-align: left;
+}
+
+.sensory-case-study p:not(.sensory-category):not(.sensory-finding-label):not(.location-label):not(.concept-selected-label):not(.sensory-intro) {
+  color: var(--sensory-color-body);
+  font-family: var(--sensory-font-body);
+  font-size: var(--sensory-size-body);
+  font-weight: var(--sensory-weight-regular);
+  line-height: var(--sensory-leading-body);
+  letter-spacing: normal;
+}
+
+.sensory-case-study .sensory-intro {
+  color: var(--sensory-color-intro);
+  font-family: var(--sensory-font-body);
+  font-size: var(--sensory-size-intro);
+  font-weight: var(--sensory-weight-regular);
+  line-height: var(--sensory-leading-intro);
+  letter-spacing: normal;
+}
+
+.sensory-case-study li {
+  color: var(--sensory-color-body);
+  font-family: var(--sensory-font-body);
+  font-size: var(--sensory-size-body);
+  font-weight: var(--sensory-weight-regular);
+  line-height: var(--sensory-leading-body);
+  letter-spacing: normal;
+}
+
+.sensory-case-study .research-timeline-figure figcaption,
+.sensory-case-study .architect-interview-photo figcaption {
+  color: var(--sensory-color-caption);
+  font-family: var(--sensory-font-body);
+  font-size: var(--sensory-size-caption);
+  font-weight: var(--sensory-weight-regular);
+  line-height: var(--sensory-leading-caption);
+  letter-spacing: normal;
+  text-align: left;
+}
+
+@media (max-width: 900px) {
+  .sensory-findings-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .prototype-website-gallery {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .prototype-sensor-gallery {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 768px) {
+  .sensory-case-study {
+    padding: 30px 15px 20px;
+  }
+
+  .prototype-sensor-gallery {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .concept-development-grid {
+    grid-template-columns: 1fr;
+    row-gap: 32px;
+  }
+
+  .ideation-explored-list {
+    grid-template-columns: 1fr;
+    row-gap: 24px;
+  }
+
+  .sensory-hero {
+    display: block;
+  }
+
+  .sensory-hero-gallery-item {
+    height: 280px;
+  }
+
+  .sensory-section {
+    padding-top: 52px;
+  }
+
+  .sensory-section.sensory-interviews {
+    padding-bottom: 28px;
+  }
+
+  .sensory-research,
+  .sensory-process {
+    padding-top: 60px;
+  }
+
+  .sensory-section.sensory-observations {
+    padding-top: 32px;
+  }
+
+  .sensory-observation-subsection + .sensory-observation-subsection {
+    margin-top: 52px;
+  }
+
+  .sensory-brief-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .sensory-zones-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .sensory-final-model-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .sensory-brief-block {
+    padding: 20px;
+  }
+
+  .interview-findings-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .design-goals-list {
+    grid-template-columns: 1fr;
+    row-gap: 20px;
+  }
+
+  .final-insights-list {
+    grid-template-columns: 1fr;
+    row-gap: 24px;
+  }
+
+  .architect-interview-layout {
+    gap: 18px;
+  }
+
+  .graffiti-wall-image-scroll {
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .graffiti-wall-image-scroll img {
+    width: max(100%, 900px);
+    max-width: none;
+  }
+
+  .research-setup-timeline {
+    padding-right: 0;
+  }
+
+  .sensory-case-study {
+    --sensory-size-h1: 32px;
+    --sensory-size-h2: 24px;
+    --sensory-size-intro: 16px;
+  }
+
+  .sensory-hero-media {
+    min-height: 240px;
+  }
+
+  .sensory-research-grid .sensory-media,
+  .sensory-process-grid .sensory-media {
+    min-height: 220px;
+  }
+
+  .research-subheading {
+    display: none;
+  }
+
+  .research-observation-image {
+    width: 66%;
+  }
+
+  .research-behavioural-map-image {
+    width: 88%;
+  }
+
+  .exploration-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .exploration-inspiration {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+    margin-top: 28px;
+  }
+
+  .exploration-image {
+    height: 220px;
+  }
+
+  .sensory-final-grid .sensory-media {
+    min-height: 240px;
+  }
+
+  .sensory-insight {
+    min-height: 0;
+  }
+
+  .sensory-findings-grid {
+    grid-template-columns: 1fr;
+    row-gap: 24px;
+  }
+}
+
+@media (max-width: 480px) {
+  .sensory-case-study {
+    --sensory-size-h1: 28px;
+  }
+
+  .prototype-website-gallery {
+    grid-template-columns: 1fr;
+  }
+
+  .prototype-sensor-gallery {
+    grid-template-columns: 1fr;
+  }
+
+  .sensory-media-grid,
+  .sensory-insight-grid {
+    gap: 16px;
+    margin-top: 24px;
+  }
+
+  .sensory-findings-grid {
+    margin-top: 0;
+  }
+
+  .sensory-media {
+    width: 100%;
+    max-width: 100%;
+    min-height: 220px;
+    padding: 18px;
+  }
+
+  .sensory-hero-media {
+    min-height: 240px;
+  }
+
+  .interview-findings-list {
+    grid-template-columns: 1fr;
+    row-gap: 10px;
+  }
+
+  .interview-owner-group {
+    margin-top: 24px;
+  }
+
+  .interview-group-divider {
+    margin-top: 24px;
+  }
+
+  .architect-interview-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .architect-key-insights {
+    grid-template-columns: 1fr;
+  }
+
+  .research-observation-image {
+    width: 86%;
+  }
+
+  .research-behavioural-map-image {
+    width: 100%;
+  }
+
+  .sensory-final-grid .sensory-media {
+    min-height: 240px;
+  }
+
+  .sensory-hero-media,
+  .sensory-final-grid .sensory-media,
+  .sensory-research-grid .sensory-media,
+  .sensory-process-grid .sensory-media,
+  .sensory-media {
+    aspect-ratio: auto;
+  }
+}
