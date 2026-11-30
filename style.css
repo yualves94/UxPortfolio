@@ -1,6 +1,12 @@
 @import url('https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@400;700&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
 
+:root {
+  --glass-blur: blur(16px);
+  --glass-bg: rgba(0, 0, 0, 0.5);
+  --glass-border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
 @keyframes fadeInScale {
   from {
     opacity: 0;
@@ -29,7 +35,7 @@ body {
 body {
   background-color: #1a1a1a;
   background-image:
-    linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)),
+    linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)),
     url('Images/Slime3png.png');
   background-position: center top;
   background-repeat: no-repeat;
@@ -64,7 +70,7 @@ nav ul {
   display: flex;
   justify-content: center;
   gap: 8px;
-  background: rgba(0, 0, 0, 0.25);
+  background: rgba(0, 0, 0, 0.35);
   backdrop-filter: blur(10px);
   -webkit-backdrop-filter: blur(10px);
   border-radius: 50px;
@@ -217,8 +223,10 @@ nav a:hover {
 .right-shape,
 .soft-skills-box {
   width: 100%;
-  background: rgba(0, 0, 0, 0.45);
-  border: 1px solid rgba(255, 255, 255, 0.18);
+  background: var(--glass-bg);
+  backdrop-filter: var(--glass-blur);
+  -webkit-backdrop-filter: var(--glass-blur);
+  border: var(--glass-border);
   border-radius: 18px;
   box-sizing: border-box;
   box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
@@ -376,6 +384,8 @@ nav a:hover {
   display: flex;
   flex-direction: column;
   align-items: stretch;
+  height: 100%;
+  min-height: 0;
   background: rgba(10, 10, 10, 0.58);
   backdrop-filter: blur(8px);
   -webkit-backdrop-filter: blur(8px);
@@ -402,6 +412,8 @@ nav a:hover {
 }
 
 .project-thumb {
+  flex: 0 0 auto;
+  position: relative;
   width: 100%;
   aspect-ratio: 1 / 1;
   background: rgba(18, 18, 18, 0.62);
@@ -416,11 +428,19 @@ nav a:hover {
 }
 
 .project-thumb-img {
-  width: 100%;
-  height: 100%;
+  position: absolute;
+  inset: 16px;
+  width: calc(100% - 32px);
+  height: calc(100% - 32px);
   object-fit: cover;
   display: block;
   border-radius: 8px;
+}
+
+.sensory-thumbnail {
+  object-fit: contain;
+  object-position: center;
+  background: rgba(18, 18, 18, 0.62);
 }
 
 .minor-thumbnail {
@@ -428,6 +448,12 @@ nav a:hover {
 }
 
 .project-caption {
+  height: 68px;
+  min-height: 68px;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   padding: 12px 12px 14px;
   text-align: center;
   font-weight: 700;
@@ -436,6 +462,7 @@ nav a:hover {
   background: transparent;
   filter: drop-shadow(0 0 8px rgba(145, 247, 120, 0.35));
 }
+
 
 .project-description {
   font-family: 'Inter', sans-serif;
@@ -841,4 +868,97 @@ footer p {
 .project-block p,
 .project-block li {
   font-family: 'Inter', sans-serif;
+}
+
+@font-face {
+  font-family: 'Michroma';
+  src: url('Fonts/Michroma-Regular.ttf') format('truetype');
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Chakra Petch';
+  src: url('Fonts/ChakraPetch-Regular.ttf') format('truetype');
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Chakra Petch';
+  src: url('Fonts/ChakraPetch-Medium.ttf') format('truetype');
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Chakra Petch';
+  src: url('Fonts/ChakraPetch-SemiBold.ttf') format('truetype');
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Chakra Petch';
+  src: url('Fonts/ChakraPetch-Bold.ttf') format('truetype');
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}
+
+/* Home-only typography. :has keeps these overrides from affecting shared pages. */
+body:has(#main-content) #desktop-wrapper,
+body:has(#main-content) #desktop-wrapper * {
+  font-family: 'Chakra Petch', sans-serif;
+}
+
+body:has(#main-content) #desktop-wrapper h1,
+body:has(#main-content) #desktop-wrapper h2,
+body:has(#main-content) #desktop-wrapper h3,
+body:has(#main-content) #desktop-wrapper .projects-title,
+body:has(#main-content) #desktop-wrapper .project-subtitle,
+body:has(#main-content) #desktop-wrapper .project-block-title,
+body:has(#main-content) #desktop-wrapper .sketch-title,
+body:has(#main-content) #desktop-wrapper .timeline-title {
+  font-family: 'Michroma', sans-serif;
+}
+
+body:has(#main-content) #desktop-wrapper h1 strong {
+  font-family: 'Michroma', sans-serif;
+}
+
+body:has(#main-content) header nav ul {
+  background: var(--glass-bg);
+  backdrop-filter: var(--glass-blur);
+  -webkit-backdrop-filter: var(--glass-blur);
+  border: var(--glass-border);
+}
+
+body:has(#main-content) {
+  background-image:
+    linear-gradient(
+      to bottom,
+      rgba(0, 0, 0, 0.18) 0%,
+      rgba(0, 0, 0, 0.28) 55%,
+      rgba(0, 0, 0, 0.72) 100%
+    ),
+    url('Images/Slime3png.png');
+}
+
+body:has(#main-content) header nav a {
+  font-family: 'Chakra Petch', 'Segoe UI', sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  line-height: 17px;
+  text-transform: uppercase;
+  color: #a7b2c0;
+}
+
+body:has(#main-content) header nav a:hover {
+  color: #111;
 }
