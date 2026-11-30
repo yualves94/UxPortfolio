@@ -1,0 +1,994 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sensory Garden — Yuri's UX Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="sensorygarden.css" />
+  <link rel="stylesheet" href="typography.css" />
+</head>
+
+<body>
+  <!-- Header and navigation -->
+  <header>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about-me.html">About Me</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="sensory-case-study">
+    <!-- Hero / Project Introduction -->
+    <section class="sensory-hero" aria-labelledby="sensory-title">
+      <div class="sensory-hero-copy">
+        <h1 id="sensory-title">Sensory Garden</h1>
+        <p class="sensory-category">UX Research · Spatial Design · Service Design</p>
+        <p class="sensory-placeholder sensory-intro">Sensory Garden is a spatial experience designed to transform an underused green space at THUAS into an interactive environment for students to explore, relax and connect. Developed for a real client, the project combined user research, spatial design, physical prototyping and a supporting digital experience.</p>
+      </div>
+      <div class="sensory-hero-gallery" aria-label="Sensory Garden project showcase">
+        <div class="sensory-hero-gallery-track">
+          <figure class="sensory-hero-gallery-item">
+            <a class="sensory-hero-gallery-link" href="Images/finalscalemodel.png" aria-label="View the final garden scale model in full size">
+              <img src="Images/finalscalemodel.png" alt="Final garden scale model" />
+            </a>
+          </figure>
+          <figure class="sensory-hero-gallery-item">
+            <a class="sensory-hero-gallery-link" href="Images/Sensory Garden Laptop Showcase.png" aria-label="View the website mockup in full size">
+              <img src="Images/Sensory Garden Laptop Showcase.png" alt="Sensory Garden website laptop mockup" />
+            </a>
+          </figure>
+          <figure class="sensory-hero-gallery-item">
+            <a class="sensory-hero-gallery-link" href="Images/sight.png" aria-label="View the sight zone detail in full size">
+              <img src="Images/sight.png" alt="Sensory Garden sight zone detail" />
+            </a>
+          </figure>
+          <figure class="sensory-hero-gallery-item">
+            <a class="sensory-hero-gallery-link" href="Images/Basil Bed Status App Mockup.png" aria-label="View the basil bed status app mockup in full size">
+              <img src="Images/Basil Bed Status App Mockup.png" alt="Basil bed status app mockup" />
+            </a>
+          </figure>
+          <figure class="sensory-hero-gallery-item">
+            <a class="sensory-hero-gallery-link" href="Images/Plantbed.png" aria-label="View the physical plantbed prototype in full size">
+              <img src="Images/Plantbed.png" alt="Full-scale Sensory Garden plantbed prototype" />
+            </a>
+          </figure>
+        </div>
+      </div>
+      <div class="sensory-hero-gallery-controls" aria-label="Gallery navigation">
+        <div class="sensory-hero-gallery-progress" aria-hidden="true">
+          <div class="sensory-hero-gallery-progress-fill"></div>
+        </div>
+        <button class="sensory-hero-gallery-arrow sensory-hero-gallery-prev" type="button" aria-label="Previous gallery image">&larr;</button>
+        <button class="sensory-hero-gallery-arrow sensory-hero-gallery-next" type="button" aria-label="Next gallery image">&rarr;</button>
+      </div>
+    </section>
+
+    <section class="sensory-section sensory-brief" aria-labelledby="sensory-brief-title">
+      <h2 id="sensory-brief-title">The Design Brief</h2>
+      <p class="sensory-placeholder sensory-intro sensory-brief-intro">The Green Office, a student-led sustainability initiative at The Hague University of Applied Sciences, challenged our team to transform an underused outdoor space on campus into an inviting community garden.</p>
+
+      <div class="sensory-brief-grid">
+        <article class="sensory-brief-block">
+          <h3>The Challenge</h3>
+          <p class="sensory-placeholder">The space was empty and rarely used, offering little reason for students to spend time there or connect with one another.</p>
+        </article>
+        <article class="sensory-brief-block">
+          <h3>The Objective</h3>
+          <p class="sensory-placeholder">Create an engaging, sustainable and community-driven garden that encourages students to explore, participate and return.</p>
+        </article>
+      </div>
+
+      <hr class="sensory-brief-divider" />
+    </section>
+
+    <!-- Research Setup -->
+    <section class="sensory-section sensory-research sensory-research-setup" aria-labelledby="research-setup-title">
+      <h2 id="research-setup-title">Research Setup</h2>
+      <p class="sensory-placeholder research-setup-subtitle">Defining what we needed to understand before designing the garden.</p>
+
+      <ol class="research-setup-timeline">
+        <li class="research-setup-step">
+          <h3 class="research-setup-heading"><span class="research-setup-number">01</span> / RESEARCH AIM</h3>
+          <div class="research-setup-copy">
+            <p>Understand what encourages long-term engagement in shared outdoor spaces.</p>
+            <p>Identify the conditions, cues and community structures that make people want to return.</p>
+          </div>
+        </li>
+        <li class="research-setup-step">
+          <h3 class="research-setup-heading"><span class="research-setup-number">02</span> / KEY RESEARCH QUESTIONS</h3>
+          <div class="research-setup-copy">
+            <p>What makes a community space work?</p>
+            <p>What can we learn from existing gardens, and what makes people return to shared spaces?</p>
+          </div>
+        </li>
+        <li class="research-setup-step">
+          <h3 class="research-setup-heading"><span class="research-setup-number">03</span> / RESEARCH METHODS</h3>
+          <ul class="research-methods">
+            <li>Observations</li>
+            <li>Interviews</li>
+            <li>Graffiti Walls</li>
+            <li>Metaphors</li>
+          </ul>
+        </li>
+      </ol>
+    </section>
+
+    <hr class="sensory-brief-divider observations-divider" />
+    <section class="sensory-section sensory-observations" aria-labelledby="observations-title">
+      <h2 id="observations-title">Observations</h2>
+
+      <div class="sensory-observation-subsection" aria-labelledby="observation-mapping-title">
+        <div class="sensory-research-evidence">
+          <div class="research-summary">
+            <h3 id="observation-mapping-title" class="observations-subsection-title">Observation &amp; Behavioural Mapping</h3>
+            <p class="location-label">HUIJGENSPARK · THE HAGUE</p>
+          </div>
+
+          <ol class="research-timeline">
+            <li class="research-timeline-stage">
+              <h4 class="research-timeline-heading"><span class="research-timeline-number">01</span> · Observation</h4>
+              <figure class="research-timeline-figure research-observation-image">
+                <a class="sensory-image-link" href="Images/park1.png" target="_blank" rel="noopener" aria-label="View park observation image in full size">
+                  <img src="Images/park1.png" alt="People and activity in Huijgenspark" />
+                </a>
+                <figcaption>Observing how people move, stop and interact with the space.</figcaption>
+              </figure>
+            </li>
+            <li class="research-timeline-stage">
+              <h4 class="research-timeline-heading"><span class="research-timeline-number">02</span> · Behavioural Mapping</h4>
+              <figure class="research-timeline-figure research-behavioural-map-image">
+                <a class="sensory-image-link" href="Images/behavioural2.png" target="_blank" rel="noopener" aria-label="View behavioural map in full size">
+                  <img src="Images/behavioural2.png" alt="Behavioural map of social activity in Huijgenspark" />
+                </a>
+                <figcaption>Translating observations into a visual map of movement and activity patterns.</figcaption>
+              </figure>
+            </li>
+          </ol>
+        </div>
+      </div>
+
+      <div class="sensory-observation-subsection sensory-exploration" aria-labelledby="field-observations-title">
+        <h3 id="field-observations-title" class="observations-subsection-title">Field Observations</h3>
+        <p class="sensory-placeholder">We explored different outdoor spaces to understand how their design influences people's behaviour and interaction.</p>
+
+        <div class="exploration-grid">
+          <article class="exploration-item">
+            <a class="sensory-image-link" href="Images/Delft_garden.jpg" target="_blank" rel="noopener" aria-label="View Delft garden image in full size">
+              <img class="exploration-image exploration-photo exploration-photo-delft" src="Images/Delft_garden.jpg" alt="Garden beds and layout at the Community Campus Farm in Delft" />
+            </a>
+            <p class="location-label">COMMUNITY CAMPUS FARM · DELFT</p>
+          </article>
+
+          <article class="exploration-item">
+            <a class="sensory-image-link" href="Images/Zuiderpark_garden.jpg" target="_blank" rel="noopener" aria-label="View Zuiderpark garden image in full size">
+              <img class="exploration-image exploration-photo exploration-photo-zuiderpark" src="Images/Zuiderpark_garden.jpg" alt="Central pathway leading toward a garden structure in Zuiderpark" />
+            </a>
+            <p class="location-label">ZUIDERPARK · THE HAGUE</p>
+          </article>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- What We Discovered -->
+    <section class="sensory-section sensory-discoveries-section">
+      <div class="sensory-insight-grid sensory-findings-grid">
+        <article class="sensory-insight">
+          <p class="sensory-finding-label">01 / FINDING</p>
+          <h3>Reasons to Stay</h3>
+          <p>Activities encourage people to spend more time outdoors.</p>
+        </article>
+        <article class="sensory-insight">
+          <p class="sensory-finding-label">02 / FINDING</p>
+          <h3>Shared Ownership</h3>
+          <p>Participation creates connection and belonging.</p>
+        </article>
+        <article class="sensory-insight">
+          <p class="sensory-finding-label">03 / FINDING</p>
+          <h3>Curiosity &amp; Exploration</h3>
+          <p>Unexpected elements invite people to explore.</p>
+        </article>
+      </div>
+    </section>
+
+    <hr class="sensory-brief-divider sensory-interviews-divider" />
+    <section class="sensory-section sensory-interviews" aria-labelledby="sensory-interviews-title">
+      <h2 id="sensory-interviews-title">Interviews</h2>
+      <p class="sensory-placeholder sensory-interviews-intro">We explored two perspectives: how students use outdoor campus spaces and what motivates participation in community gardening.</p>
+
+      <div class="interview-group">
+        <h3 class="interview-group-title">Student Interviews</h3>
+        <p class="interview-group-description">We spoke with students to understand how they perceive and use outdoor campus spaces, and what might encourage them to spend more time there.</p>
+        <ul class="interview-findings-list">
+          <li>Weather strongly affects usage frequency</li>
+          <li>Space used as a break between focused activities</li>
+          <li>Openness and space are valued, but lack of seating limits use</li>
+        </ul>
+      </div>
+
+      <hr class="interview-group-divider" />
+
+      <div class="interview-group interview-owner-group">
+        <h3 class="interview-group-title">Plantbed Owner Interview</h3>
+        <p class="interview-group-description">We interviewed a student who rents a planting bed at Delft Community Garden to explore what motivates participation and long-term engagement.</p>
+        <ul class="interview-findings-list">
+          <li>Investment creates commitment</li>
+          <li>Community forms through shared activities</li>
+          <li>Aesthetic quality enhances the experience</li>
+        </ul>
+      </div>
+
+      <hr class="interview-group-divider" />
+
+      <div class="interview-group interview-architect-group">
+        <h3 class="interview-group-title">Interview with a Garden Architect &amp; Designer</h3>
+        <p class="interview-group-description">We interviewed Rutger Spoelstra, the architect behind Delft Community Campus Farm, who visited our university to explore the space we were redesigning. During an almost two-hour session, he shared practical recommendations on garden layouts, materials, weather considerations and ways to encourage people to engage with the space.</p>
+
+        <div class="architect-interview-layout">
+          <div class="architect-interview-left-column">
+            <figure class="architect-interview-photo">
+              <a class="sensory-image-link" href="Images/Architect1.jpg" target="_blank" rel="noopener" aria-label="View garden discussion image in full size">
+                <img src="Images/Architect1.jpg" alt="Rutger Spoelstra sketching during the discussion" />
+              </a>
+              <figcaption>Collaborative sketching session</figcaption>
+            </figure>
+
+            <h4 class="interview-key-insights-title">Key Insights</h4>
+            <ul class="interview-findings-list architect-key-insights">
+              <li>Routing as an invisible design tool</li>
+              <li>Colour as a signal of life</li>
+              <li>Seasonal extension through a greenhouse</li>
+              <li>Soil as an active participant</li>
+            </ul>
+          </div>
+
+          <figure class="architect-interview-photo architect-sketch-photo">
+            <a class="sensory-image-link" href="Images/Architect2.jpg" target="_blank" rel="noopener" aria-label="View garden layout sketch in full size">
+              <img src="Images/Architect2.jpg" alt="Garden layout sketch created by Rutger Spoelstra" />
+            </a>
+            <figcaption>Garden layout sketch by Rutger Spoelstra</figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <hr class="interview-group-divider" />
+
+      <div class="interview-group graffiti-walls-group">
+        <h3 class="interview-group-title">Graffiti Walls</h3>
+        <p class="interview-group-description">We placed Graffiti Walls around the university to collect spontaneous, anonymous feedback from students about outdoor campus spaces and community gardening. This passive research method allowed us to gather different perspectives while conducting other research activities.</p>
+
+        <div class="graffiti-wall-results">
+          <figure class="graffiti-wall-result">
+            <h4>What would encourage you to go outside (not weather related)?</h4>
+            <div class="graffiti-wall-image-scroll">
+              <a class="sensory-image-link" href="Images/Graffiti Wall 1.png" target="_blank" rel="noopener" aria-label="View graffiti wall one in full size">
+                <img src="Images/Graffiti Wall 1.png" alt="Yellow sticky note responses to what would encourage students to go outside, excluding weather" />
+              </a>
+            </div>
+          </figure>
+          <figure class="graffiti-wall-result">
+            <h4>How could you benefit from a student garden?</h4>
+            <div class="graffiti-wall-image-scroll">
+              <a class="sensory-image-link" href="Images/Graffiti Wall 2.png" target="_blank" rel="noopener" aria-label="View graffiti wall two in full size">
+                <img src="Images/Graffiti Wall 2.png" alt="Purple sticky note responses to how students could benefit from a student garden" />
+              </a>
+            </div>
+          </figure>
+        </div>
+
+        <h4 class="interview-key-insights-title graffiti-key-findings-title">Key Findings</h4>
+        <ul class="interview-findings-list graffiti-key-findings">
+          <li>Students suggested different activities and incentives to encourage outdoor participation.</li>
+          <li>Gardening was associated with relaxation, fresh air, and opportunities for community involvement.</li>
+          <li>Responses revealed diverse motivations, highlighting the importance of supporting different uses of the outdoor space.</li>
+        </ul>
+      </div>
+
+      <div class="interview-group metaphors-group">
+        <h3 class="interview-group-title">Metaphors</h3>
+        <p class="interview-group-description">As part of our Research Toolbox course, we used the metaphor “My garden of relationships” to explore how garden elements could represent qualities people value in relationships. Participants selected elements such as benches, flowers, and sunlight, either visually or verbally, and assigned symbolic meanings to them. Similar choices and interpretations emerged, helping us identify elements that could support feelings of connection and community in our garden design.</p>
+      </div>
+    </section>
+
+    <hr class="sensory-brief-divider research-stage-divider" />
+    <section class="sensory-section research-synthesis-section" aria-labelledby="research-synthesis-title">
+      <h2 id="research-synthesis-title">Research Synthesis</h2>
+      <div class="research-editorial-subsection research-synthesis">
+        <p class="sensory-placeholder sensory-interviews-intro">Our synthesis wall. Lots of research, lots of sticky notes! :)</p>
+        <figure class="research-timeline-figure synthesis-wall-figure">
+          <a class="sensory-image-link" href="Images/SynthesisWall.jpg" target="_blank" rel="noopener" aria-label="View synthesis wall in full size">
+            <img src="Images/SynthesisWall.jpg" alt="Physical synthesis wall combining research findings, observations, and early garden design concepts" />
+          </a>
+          <figcaption>Final synthesis wall bringing together research findings, observations, and early design concepts.</figcaption>
+        </figure>
+      </div>
+
+      <div class="research-editorial-subsection final-insights-section">
+        <h3 class="interview-group-title">Final Insights</h3>
+        <p class="interview-group-description">Four key insights that shaped our garden concept.</p>
+        <ol class="final-insights-list">
+          <li>
+            <span class="final-insight-number">01</span>
+            <div>
+              <h4>Community through shared activities</h4>
+              <p>Connections grow through doing things together.</p>
+            </div>
+          </li>
+          <li>
+            <span class="final-insight-number">02</span>
+            <div>
+              <h4>A reason to visit year-round</h4>
+              <p>The garden needs to offer more than good weather.</p>
+            </div>
+          </li>
+          <li>
+            <span class="final-insight-number">03</span>
+            <div>
+              <h4>Spatial design drives engagement</h4>
+              <p>Inviting pathways and details encourage exploration.</p>
+            </div>
+          </li>
+          <li>
+            <span class="final-insight-number">04</span>
+            <div>
+              <h4>Personal involvement brings people back</h4>
+              <p>Caring for something creates a reason to return.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <hr class="sensory-brief-divider research-stage-divider" />
+    <section class="sensory-section design-vision-goals-main-section" aria-labelledby="design-vision-goals-title">
+      <h2 id="design-vision-goals-title">Design Vision &amp; Goals</h2>
+      <div class="research-editorial-subsection design-vision-goals-section">
+        <h4 class="interview-key-insights-title design-content-subheading design-vision-subheading">Design Vision</h4>
+        <p class="interview-group-description">Our design vision is to create an immersive, interactive sensory garden that encourages exploration, curiosity and social connection. A calm, evolving space where students can relax, participate in shared activities and find reasons to return.</p>
+
+        <h4 class="interview-key-insights-title design-content-subheading design-goals-subheading">Design Goals</h4>
+        <ul class="design-goals-list">
+          <li><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="m3 8 3.2 3.2L13 4.5" /></svg><span>Create a space that feels worth visiting.</span></li>
+          <li><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="m3 8 3.2 3.2L13 4.5" /></svg><span>Ensure basic physical comfort in all weather conditions.</span></li>
+          <li><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="m3 8 3.2 3.2L13 4.5" /></svg><span>Guide people through the space intuitively.</span></li>
+          <li><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="m3 8 3.2 3.2L13 4.5" /></svg><span>Make engagement easy and low-pressure.</span></li>
+          <li><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="m3 8 3.2 3.2L13 4.5" /></svg><span>Give the garden a distinct and memorable identity.</span></li>
+          <li><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="m3 8 3.2 3.2L13 4.5" /></svg><span>Support both individual relaxation and group activities.</span></li>
+          <li><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="m3 8 3.2 3.2L13 4.5" /></svg><span>Allow the space to evolve with the seasons and its users.</span></li>
+          <li><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="m3 8 3.2 3.2L13 4.5" /></svg><span>Foster a sense of community through shared activities.</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <hr class="sensory-brief-divider research-stage-divider" />
+    <section class="sensory-section ideation-concept-main-section" aria-labelledby="ideation-concept-title">
+      <h2 id="ideation-concept-title">Ideation &amp; Concept Development</h2>
+      <div class="research-editorial-subsection ideation-brainstorming">
+        <h3 class="observations-subsection-title">Brainstorming</h3>
+        <p class="interview-group-description">We explored ideas around community, sensory experiences, comfort and accessibility, translating our research into possible directions for the garden.</p>
+        <figure class="research-timeline-figure ideation-brainstorming-image">
+          <a class="sensory-image-link" href="Images/Team Brainstorm.png" target="_blank" rel="noopener" aria-label="View brainstorming image in full size">
+            <img src="Images/Team Brainstorm.png" alt="Team brainstorming session with four groups exploring ideas for the sensory garden" />
+          </a>
+        </figure>
+
+        <ol class="ideation-explored-list">
+          <li>
+            <span class="final-insight-number">01</span>
+            <div>
+              <h4>Community &amp; Shared Activities</h4>
+              <p>Workshops, gardening together and social spaces.</p>
+            </div>
+          </li>
+          <li>
+            <span class="final-insight-number">02</span>
+            <div>
+              <h4>Flexible Spaces</h4>
+              <p>Different areas for different activities and user groups.</p>
+            </div>
+          </li>
+          <li>
+            <span class="final-insight-number">03</span>
+            <div>
+              <h4>Year-Round Use</h4>
+              <p>Sheltered spaces, seasonal plants and weather protection.</p>
+            </div>
+          </li>
+          <li>
+            <span class="final-insight-number">04</span>
+            <div>
+              <h4>Exploration &amp; Navigation</h4>
+              <p>Accessible pathways and inviting entrances.</p>
+            </div>
+          </li>
+        </ol>
+
+        <p class="ideation-process-reflection">Many of our initial ideas reflected what we already knew, so we explored additional methods to bring in fresh perspectives.</p>
+      </div>
+
+      <div class="research-editorial-subsection ideation-focus-group">
+        <h3 class="observations-subsection-title">Focus Group</h3>
+        <p class="interview-group-description">We invited students to contribute ideas based on our How Might We questions, bringing new perspectives into the concept development process.</p>
+        <figure class="research-timeline-figure ideation-focus-group-image">
+          <a class="sensory-image-link" href="Images/Focus Group.png" target="_blank" rel="noopener" aria-label="View focus group image in full size">
+            <img src="Images/Focus Group.png" alt="Students contributing ideas during a focus group" />
+          </a>
+        </figure>
+        <p class="ideation-focus-group-outcome">The session introduced ideas for shared activities, sensory experiences, comfortable seating and seasonal features, helping us explore possibilities beyond our initial brainstorming.</p>
+      </div>
+
+      <div class="research-editorial-subsection ideation-random-association">
+        <h3 class="observations-subsection-title">Random Word Association</h3>
+        <p class="interview-group-description">We used random words to explore our How Might We questions from different perspectives, helping us move beyond obvious garden solutions and generate unexpected ideas.</p>
+        <figure class="research-timeline-figure ideation-random-association-image">
+          <a class="sensory-image-link" href="Images/Random Word Association.png" target="_blank" rel="noopener" aria-label="View random word association image in full size">
+            <img src="Images/Random Word Association.png" alt="Random word association exercise generating ideas for the garden" />
+          </a>
+        </figure>
+        <p class="ideation-random-association-outcome">This method led to ideas such as hidden pathways, seasonal activities, water features, workshops and themed areas, expanding the possibilities for the garden concept.</p>
+      </div>
+
+      <div class="research-editorial-subsection ideation-dwi-toolkit">
+        <h3 class="observations-subsection-title">DWI Toolkit</h3>
+        <p class="interview-group-description">We used the Design with Intent Toolkit to explore our design challenges through behavioural design principles, helping us approach our How Might We questions from different perspectives.</p>
+        <figure class="research-timeline-figure ideation-dwi-toolkit-image">
+          <a class="sensory-image-link" href="Images/DWI TOOLKIT.png" target="_blank" rel="noopener" aria-label="View DWI Toolkit image in full size">
+            <img src="Images/DWI TOOLKIT.png" alt="Design with Intent Toolkit applied to the sensory garden" />
+          </a>
+        </figure>
+        <p class="ideation-dwi-toolkit-outcome">By applying different design lenses, we explored ways to make the garden more visible, encourage natural social interactions, and give students personal reasons to return. These ideas helped us identify potential design directions for the garden.</p>
+      </div>
+
+      <div class="research-editorial-subsection ideation-collage">
+        <h3 class="observations-subsection-title">Collage</h3>
+        <p class="interview-group-description">We invited participants to create visual collages representing how they wanted the garden to feel and the experiences they associated with an outdoor space.</p>
+        <figure class="research-timeline-figure ideation-collage-image">
+          <a class="sensory-image-link" href="Images/Collage.png" target="_blank" rel="noopener" aria-label="View collage image in full size">
+            <img src="Images/Collage.png" alt="Participants' visual collages about the sensory garden" />
+          </a>
+        </figure>
+        <p class="ideation-collage-outcome">The collages revealed recurring themes such as relaxation, nature, community, biodiversity, and personal growth. These findings helped us understand the atmosphere and experiences students wanted from the garden, informing our concept development.</p>
+      </div>
+
+      <div class="research-editorial-subsection ideation-flexible-modelling">
+        <h3 class="observations-subsection-title">Flexible Modelling</h3>
+        <p class="interview-group-description">We invited participants to create their ideal garden by arranging elements such as seating, plants, pathways, and shelters on a photograph of the actual outdoor space.</p>
+        <figure class="research-timeline-figure ideation-flexible-modelling-image">
+          <a class="sensory-image-link" href="Images/Flexible Modeling.png" target="_blank" rel="noopener" aria-label="View flexible modelling image in full size">
+            <img src="Images/Flexible Modeling.png" alt="Participants arranging garden elements on a photograph of the outdoor space" />
+          </a>
+        </figure>
+        <p class="ideation-flexible-modelling-outcome">Participants showed a preference for comfortable seating, natural elements, quiet areas, and visual separation from the surrounding buildings. Their designs highlighted the importance of creating a space for relaxation rather than highly structured activities.</p>
+      </div>
+    </section>
+
+    <hr class="sensory-brief-divider research-stage-divider" />
+    <section class="sensory-section concept-development-section" aria-labelledby="concept-development-title">
+      <h2 id="concept-development-title">Concept Development</h2>
+      <p class="interview-group-description concept-development-intro">Based on our research findings and ideation activities, we developed three different garden concepts, each exploring a different approach to transforming the unused outdoor space into a meaningful environment for students.</p>
+
+      <div class="concept-development-grid">
+        <article class="concept-development-item">
+          <div class="concept-development-item-heading">
+            <h3 class="observations-subsection-title">Butterflies &amp; Books</h3>
+          </div>
+          <figure class="research-timeline-figure concept-development-poster">
+            <a class="sensory-image-link" href="Images/ButterflyandBooksgarden.png" target="_blank" rel="noopener" aria-label="View Butterflies and Books concept poster in full size">
+              <img src="Images/ButterflyandBooksgarden.png" alt="Butterflies &amp; Books garden concept poster" />
+            </a>
+          </figure>
+        </article>
+
+        <article class="concept-development-item">
+          <div class="concept-development-item-heading">
+            <h3 class="observations-subsection-title">Sustainability Garden</h3>
+          </div>
+          <figure class="research-timeline-figure concept-development-poster">
+            <a class="sensory-image-link" href="Images/TheSustainabilityGarden.png" target="_blank" rel="noopener" aria-label="View Sustainability Garden concept poster in full size">
+              <img src="Images/TheSustainabilityGarden.png" alt="Sustainability Garden concept poster" />
+            </a>
+          </figure>
+        </article>
+
+        <article class="concept-development-item">
+          <div class="concept-development-item-heading">
+            <h3 class="observations-subsection-title">Sensory Garden</h3>
+            <p class="concept-selected-label">
+              <svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="m2 6 2.5 2.5L10 3" /></svg>
+              <span>Selected Concept</span>
+            </p>
+          </div>
+          <figure class="research-timeline-figure concept-development-poster">
+            <a class="sensory-image-link" href="Images/sensorygardenposter.png" target="_blank" rel="noopener" aria-label="View selected Sensory Garden concept poster in full size">
+              <img src="Images/sensorygardenposter.png" alt="Selected Sensory Garden concept poster" />
+            </a>
+          </figure>
+        </article>
+      </div>
+
+      <h3 class="observations-subsection-title concept-selection-title">Concept Selection</h3>
+      <p class="interview-group-description concept-development-intro">We selected the Sensory Garden because it aligned with students’ everyday routines and received the most interest from our client. By engaging all five senses, the concept aimed to create a space where students could reconnect with nature, relax, and take a break from their busy academic lives. It also offered the flexibility to incorporate elements from the other two concepts.</p>
+    </section>
+
+    <hr class="sensory-brief-divider research-stage-divider" />
+    <section class="sensory-section" aria-labelledby="sensory-prototyping-title">
+      <h2 id="sensory-prototyping-title">Prototyping &amp; Testing</h2>
+      <p class="sensory-placeholder">After selecting the Sensory Garden concept, we began prototyping and testing different aspects of the experience, including the physical garden layout, digital touchpoints, workshops and sensory interactions.</p>
+
+      <div class="research-editorial-subsection prototype-subsection">
+        <h3 class="observations-subsection-title">Layout of the Garden</h3>
+        <p class="interview-group-description">We created an initial physical model to explore the arrangement of the garden's elements and understand how visitors might navigate the space. Although the first model was built without precise measurements, we tested the layout with four participants to identify areas for improvement.</p>
+        <div class="sensory-media-grid prototype-gallery">
+          <figure class="research-timeline-figure">
+            <a class="sensory-image-link" href="Images/GardenPrototype.png" target="_blank" rel="noopener" aria-label="View garden prototype photo in full size">
+              <img src="Images/GardenPrototype.png" alt="Initial physical model of the Sensory Garden" />
+            </a>
+          </figure>
+          <figure class="research-timeline-figure">
+            <a class="sensory-image-link" href="Images/GardenUserTesting01.png" target="_blank" rel="noopener" aria-label="View garden user testing photo 1 in full size">
+              <img src="Images/GardenUserTesting01.png" alt="Participant testing the initial garden model" />
+            </a>
+          </figure>
+          <figure class="research-timeline-figure">
+            <a class="sensory-image-link" href="Images/GardenUserTesting2.png" target="_blank" rel="noopener" aria-label="View garden user testing photo 2 in full size">
+              <img src="Images/GardenUserTesting2.png" alt="Participant testing the initial garden model" />
+            </a>
+          </figure>
+        </div>
+      </div>
+
+      <div class="research-editorial-subsection prototype-subsection">
+        <h3 class="observations-subsection-title">Testing &amp; Key Findings</h3>
+        <p class="interview-group-description">Testing the initial model with four participants helped us identify five improvements for the next iteration.</p>
+        <ol class="final-insights-list">
+          <li>
+            <span class="final-insight-number">01</span>
+            <div>
+              <h4>Scale Model Size</h4>
+              <p>Increase the size of the physical model.</p>
+            </div>
+          </li>
+          <li>
+            <span class="final-insight-number">02</span>
+            <div>
+              <h4>Additional Seating</h4>
+              <p>Provide more seating areas throughout the garden.</p>
+            </div>
+          </li>
+          <li>
+            <span class="final-insight-number">03</span>
+            <div>
+              <h4>Connected Pathways</h4>
+              <p>Connect the different garden areas to the centre.</p>
+            </div>
+          </li>
+          <li>
+            <span class="final-insight-number">04</span>
+            <div>
+              <h4>Seating Placement</h4>
+              <p>Remove the seating area in front of the classrooms.</p>
+            </div>
+          </li>
+          <li>
+            <span class="final-insight-number">05</span>
+            <div>
+              <h4>Circular Pathway</h4>
+              <p>Create a prominent circular pathway to guide visitors through the garden.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+
+      <div class="research-editorial-subsection prototype-subsection">
+        <h3 class="observations-subsection-title">Design Iterations</h3>
+
+        <h4 class="interview-key-insights-title design-content-subheading">Scale Model Refinement</h4>
+        <p class="interview-group-description">Following the initial testing, we rebuilt the garden model using accurate measurements. The original 8 × 8 m outdoor space was reproduced at a 1:10 scale (80 × 80 cm), allowing us to refine the layout and ensure realistic proportions.</p>
+        <div class="sensory-media-grid prototype-gallery prototype-gallery-4x3">
+          <figure class="research-timeline-figure">
+            <a class="sensory-image-link" href="Images/GardenScaleLayout.png" target="_blank" rel="noopener" aria-label="View scaled garden layout in full size">
+              <img src="Images/GardenScaleLayout.png" alt="Scaled layout of the garden model" />
+            </a>
+            <figcaption>Scaled Layout</figcaption>
+          </figure>
+          <figure class="research-timeline-figure">
+            <a class="sensory-image-link" href="Images/GardenRefinedModel.png" target="_blank" rel="noopener" aria-label="View refined garden model in full size">
+              <img src="Images/GardenRefinedModel.png" alt="Refined physical model of the garden" />
+            </a>
+            <figcaption>Refined Garden Model</figcaption>
+          </figure>
+        </div>
+
+        <h4 class="interview-key-insights-title design-content-subheading">Furniture Production</h4>
+        <p class="interview-group-description">We initially produced the miniature furniture by cutting each piece manually. To improve the fabrication process, we switched to laser cutting, making production faster and easier.</p>
+        <div class="sensory-media-grid prototype-gallery prototype-gallery-4x3">
+          <figure class="research-timeline-figure">
+            <a class="sensory-image-link" href="Images/FurnitureLaserCutting.png" target="_blank" rel="noopener" aria-label="View furniture laser cutting in full size">
+              <img src="Images/FurnitureLaserCutting.png" alt="Laser cutting furniture pieces for the garden model" />
+            </a>
+            <figcaption>Laser Cutting</figcaption>
+          </figure>
+          <figure class="research-timeline-figure">
+            <a class="sensory-image-link" href="Images/FurnitureComponents.png" target="_blank" rel="noopener" aria-label="View furniture components in full size">
+              <img src="Images/FurnitureComponents.png" alt="Components for miniature garden furniture" />
+            </a>
+            <figcaption>Furniture Components</figcaption>
+          </figure>
+          <figure class="research-timeline-figure">
+            <a class="sensory-image-link" href="Images/FurnitureFinal.png" target="_blank" rel="noopener" aria-label="View assembled furniture in full size">
+              <img src="Images/FurnitureFinal.png" alt="Assembled miniature furniture for the garden model" />
+            </a>
+            <figcaption>Assembled Furniture</figcaption>
+          </figure>
+        </div>
+
+        <h4 class="interview-key-insights-title design-content-subheading">Greenhouse Iterations</h4>
+        <p class="interview-group-description">The initial greenhouse was too small to accommodate a person at the intended scale. We increased its size almost threefold, explored a different structure and used 3D printing to produce the refined version.</p>
+        <div class="sensory-media-grid prototype-gallery">
+          <figure class="research-timeline-figure">
+            <a class="sensory-image-link" href="Images/greenhouse-iterations.png" target="_blank" rel="noopener" aria-label="View greenhouse iterations in full size">
+              <img src="Images/greenhouse-iterations.png" alt="Three stages of greenhouse development with title and arrows" />
+            </a>
+          </figure>
+        </div>
+      </div>
+
+      <div class="research-editorial-subsection prototype-subsection">
+        <h3 class="observations-subsection-title">Website Prototyping &amp; Testing</h3>
+        <div class="prototype-description-group">
+          <p class="interview-group-description">The Sensory Garden website was designed to be integrated into the THUAS student portal, allowing students to monitor flowerbed conditions through real-time sensor data, explore the garden and book workshops.</p>
+          <p class="interview-group-description">We also tested the complete workshop journey, from online booking to hands-on participation, using the think-aloud method. Participant feedback helped us improve website navigation, refine calls to action and identify the need for a dedicated workshop space within the garden.</p>
+        </div>
+
+        <h4 class="interview-key-insights-title design-content-subheading">Design Iterations</h4>
+        <ol class="final-insights-list">
+          <li>
+            <span class="final-insight-number">01</span>
+            <div>
+              <h4>High-Fidelity Prototype</h4>
+              <p>Refined the initial wireframes into a high-fidelity interface.</p>
+            </div>
+          </li>
+          <li>
+            <span class="final-insight-number">02</span>
+            <div>
+              <h4>Real-Time Map Access</h4>
+              <p>Added a dedicated real-time map button to the navigation.</p>
+            </div>
+          </li>
+          <li>
+            <span class="final-insight-number">03</span>
+            <div>
+              <h4>Workshop Booking</h4>
+              <p>Made the workshop booking button more prominent.</p>
+            </div>
+          </li>
+        </ol>
+
+        <h4 class="interview-key-insights-title design-content-subheading">High-Fidelity Prototype</h4>
+        <div class="sensory-media-grid prototype-gallery prototype-website-gallery">
+          <figure class="research-timeline-figure">
+            <a class="sensory-image-link" href="Images/Booking page.png" target="_blank" rel="noopener" aria-label="View booking page in full size">
+              <img src="Images/Booking page.png" alt="Sensory Garden website booking page" />
+            </a>
+          </figure>
+          <figure class="research-timeline-figure">
+            <a class="sensory-image-link" href="Images/Real-time Map.png" target="_blank" rel="noopener" aria-label="View real-time map in full size">
+              <img src="Images/Real-time Map.png" alt="Sensory Garden website real-time map" />
+            </a>
+          </figure>
+          <figure class="research-timeline-figure">
+            <a class="sensory-image-link" href="Images/Real-time Map2.png" target="_blank" rel="noopener" aria-label="View alternate real-time map in full size">
+              <img src="Images/Real-time Map2.png" alt="Alternate view of the Sensory Garden website real-time map" />
+            </a>
+          </figure>
+          <figure class="research-timeline-figure">
+            <a class="sensory-image-link" href="Images/Book a Workshop.png" target="_blank" rel="noopener" aria-label="View workshop booking page in full size">
+              <img src="Images/Book a Workshop.png" alt="Sensory Garden website workshop booking page" />
+            </a>
+          </figure>
+          <figure class="research-timeline-figure">
+            <a class="sensory-image-link" href="Images/Gallery.png" target="_blank" rel="noopener" aria-label="View website gallery in full size">
+              <img src="Images/Gallery.png" alt="Sensory Garden website gallery page" />
+            </a>
+          </figure>
+          <figure class="research-timeline-figure">
+            <a class="sensory-image-link" href="Images/About.png" target="_blank" rel="noopener" aria-label="View about page in full size">
+              <img src="Images/About.png" alt="Sensory Garden website about page" />
+            </a>
+          </figure>
+        </div>
+      </div>
+
+      <div class="research-editorial-subsection prototype-subsection">
+        <h3 class="observations-subsection-title">Plantbed &amp; Sensor Prototype</h3>
+        <p class="interview-group-description">We built a full-scale plantbed with real plants and an interactive Figma prototype to simulate a sensor interface. The interface was designed to display plant conditions, provide care instructions and suggest actions based on environmental data.</p>
+        <figure class="research-timeline-figure prototype-plantbed-figure">
+          <a class="sensory-image-link" href="Images/Plantbed.png" target="_blank" rel="noopener" aria-label="View plantbed prototype in full size">
+            <img src="Images/Plantbed.png" alt="Full-scale plantbed prototype with real plants" />
+          </a>
+        </figure>
+
+        <h4 class="interview-key-insights-title design-content-subheading">Design Iterations</h4>
+        <ol class="final-insights-list">
+          <li>
+            <span class="final-insight-number">01</span>
+            <div>
+              <h4>Caretaker &amp; Visitor Modes</h4>
+              <p>Introduced two modes to accommodate different user needs.</p>
+            </div>
+          </li>
+          <li>
+            <span class="final-insight-number">02</span>
+            <div>
+              <h4>Action Visibility</h4>
+              <p>Made plant care notifications and required actions more prominent.</p>
+            </div>
+          </li>
+          <li>
+            <span class="final-insight-number">03</span>
+            <div>
+              <h4>Menu Redesign</h4>
+              <p>Redesigned the navigation menu.</p>
+            </div>
+          </li>
+        </ol>
+
+        <h4 class="interview-key-insights-title design-content-subheading">Sensor Interface</h4>
+        <div class="sensory-media-grid prototype-gallery prototype-sensor-gallery">
+          <figure class="research-timeline-figure">
+            <a class="sensory-image-link" href="Images/home screen.png" target="_blank" rel="noopener" aria-label="View sensor interface home screen in full size">
+              <img src="Images/home screen.png" alt="Sensor interface home screen" />
+            </a>
+          </figure>
+          <figure class="research-timeline-figure">
+            <a class="sensory-image-link" href="Images/Plantbedselection.png" target="_blank" rel="noopener" aria-label="View plantbed selection screen in full size">
+              <img src="Images/Plantbedselection.png" alt="Sensor interface plantbed selection screen" />
+            </a>
+          </figure>
+          <figure class="research-timeline-figure">
+            <a class="sensory-image-link" href="Images/Visitors platform.png" target="_blank" rel="noopener" aria-label="View visitor platform screen in full size">
+              <img src="Images/Visitors platform.png" alt="Sensor interface visitor platform screen" />
+            </a>
+          </figure>
+          <figure class="research-timeline-figure">
+            <a class="sensory-image-link" href="Images/Basilstatus.png" target="_blank" rel="noopener" aria-label="View basil plant status screen in full size">
+              <img src="Images/Basilstatus.png" alt="Sensor interface basil plant status screen" />
+            </a>
+          </figure>
+          <figure class="research-timeline-figure">
+            <a class="sensory-image-link" href="Images/Chives unhealthy.png" target="_blank" rel="noopener" aria-label="View unhealthy chives screen in full size">
+              <img src="Images/Chives unhealthy.png" alt="Sensor interface showing unhealthy chives" />
+            </a>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <hr class="sensory-brief-divider research-stage-divider" />
+    <section class="sensory-section sensory-final-concept" aria-labelledby="sensory-final-title">
+      <h2 id="sensory-final-title">Final Concept</h2>
+      <img class="sensory-final-logo" src="Images/SensoryGardenLogo.png" alt="Sensory Garden logo" />
+
+      <div class="research-editorial-subsection sensory-final-content">
+        <p class="interview-group-description">The Sensory Garden is an interactive outdoor environment composed of five connected sensory zones. A curved pathway guides students through experiences of smell, touch, sound, taste and sight, creating opportunities for relaxation, social interaction and connection with nature.</p>
+
+        <h3 class="observations-subsection-title">The Five Sensory Zones</h3>
+        <div class="sensory-zones-layout">
+          <figure class="research-timeline-figure">
+            <a class="sensory-image-link" href="Images/GardenMap.png" target="_blank" rel="noopener" aria-label="View Sensory Garden map in full size">
+              <img src="Images/GardenMap.png" alt="Map of the five connected sensory zones in the Sensory Garden" />
+            </a>
+          </figure>
+          <ul class="sensory-zone-list">
+            <li class="sensory-zone-item sensory-zone-smell">
+              <div class="sensory-zone-heading">
+                <span class="sensory-zone-indicator" aria-hidden="true"></span>
+                <h4>Smell</h4>
+              </div>
+              <p class="interview-group-description">Fragrant plants, aromatic herbs and an interactive smell wall.</p>
+            </li>
+            <li class="sensory-zone-item sensory-zone-touch">
+              <div class="sensory-zone-heading">
+                <span class="sensory-zone-indicator" aria-hidden="true"></span>
+                <h4>Touch</h4>
+              </div>
+              <p class="interview-group-description">Textured plants, hands-on workshops and sheltered outdoor lectures.</p>
+            </li>
+            <li class="sensory-zone-item sensory-zone-sound">
+              <div class="sensory-zone-heading">
+                <span class="sensory-zone-indicator" aria-hidden="true"></span>
+                <h4>Sound</h4>
+              </div>
+              <p class="interview-group-description">A central social space with a fountain and wind chimes.</p>
+            </li>
+            <li class="sensory-zone-item sensory-zone-taste">
+              <div class="sensory-zone-heading">
+                <span class="sensory-zone-indicator" aria-hidden="true"></span>
+                <h4>Taste</h4>
+              </div>
+              <p class="interview-group-description">Edible plants, herbal drinks and a lemonade stand.</p>
+            </li>
+            <li class="sensory-zone-item sensory-zone-sight">
+              <div class="sensory-zone-heading">
+                <span class="sensory-zone-indicator" aria-hidden="true"></span>
+                <h4>Sight</h4>
+              </div>
+              <p class="interview-group-description">Colourful flowers, insect hotels and seating for relaxation.</p>
+            </li>
+          </ul>
+        </div>
+
+        <h3 class="observations-subsection-title">Final Scale Model</h3>
+        <p class="interview-group-description">The final 1:10 scale model brings together the five sensory zones, incorporating the spatial layout, furniture and interactive elements refined throughout the prototyping and testing process.</p>
+        <div class="sensory-final-model-layout">
+          <figure class="research-timeline-figure sensory-final-model-main">
+            <a class="sensory-image-link" href="Images/finalscalemodel copy.png" target="_blank" rel="noopener" aria-label="View final Sensory Garden scale model in full size">
+              <img src="Images/finalscalemodel copy.png" alt="Complete 1:10 scale model of the Sensory Garden" />
+            </a>
+          </figure>
+          <div class="sensory-final-model-grid">
+            <figure class="research-timeline-figure sensory-final-model-photo sensory-zone-smell">
+              <a class="sensory-image-link" href="Images/smell.png" target="_blank" rel="noopener" aria-label="View the smell zone in full size">
+                <img src="Images/smell.png" alt="Close-up photograph of the smell zone" />
+              </a>
+              <figcaption>Smell</figcaption>
+            </figure>
+            <figure class="research-timeline-figure sensory-final-model-photo sensory-zone-touch">
+              <a class="sensory-image-link" href="Images/touch.png" target="_blank" rel="noopener" aria-label="View the touch zone in full size">
+                <img src="Images/touch.png" alt="Close-up photograph of the touch zone" />
+              </a>
+              <figcaption>Touch</figcaption>
+            </figure>
+            <figure class="research-timeline-figure sensory-final-model-photo sensory-zone-taste">
+              <a class="sensory-image-link" href="Images/taste.png" target="_blank" rel="noopener" aria-label="View the taste zone in full size">
+                <img src="Images/taste.png" alt="Close-up photograph of the taste zone" />
+              </a>
+              <figcaption>Taste</figcaption>
+            </figure>
+            <figure class="research-timeline-figure sensory-final-model-photo sensory-zone-sight">
+              <a class="sensory-image-link" href="Images/sight.png" target="_blank" rel="noopener" aria-label="View the sight zone in full size">
+                <img src="Images/sight.png" alt="Close-up photograph of the sight zone" />
+              </a>
+              <figcaption>Sight</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="sensory-brief-divider research-stage-divider" />
+    <section class="sensory-section sensory-reflection" aria-labelledby="sensory-reflection-title">
+      <h2 id="sensory-reflection-title">[Reflection]</h2>
+      <div class="research-editorial-subsection">
+        <p>This project challenged me to think beyond digital interfaces and explore how design can shape people's experiences within a physical environment. Through different research methods and prototyping activities, I learned how spatial design, sensory experiences and social interactions can contribute to creating a place where people feel comfortable, engaged and connected.</p>
+        <p>Testing played an important role in shaping our design decisions. Observing how participants interacted with our prototypes helped us question our initial assumptions, identify opportunities for improvement and develop a concept that better responded to their needs. It also helped me understand how physical and digital touchpoints can complement each other within a broader user experience.</p>
+        <p>If I had the opportunity to continue this project, I would dedicate more time to exploring the digital experience. Although our focus was largely on developing the physical environment, I would like to explore more interactive features, refine the digital prototypes and investigate how technology could encourage students to engage with the garden without distracting them from its purpose as a space to reconnect with nature.</p>
+      </div>
+    </section>
+
+    <div class="button-container">
+      <a href="index.html" class="back-button">Back to Home</a>
+    </div>
+  </main>
+
+  <footer>
+    <p>Thanks for stopping by!</p>
+  </footer>
+
+  <div class="sensory-lightbox" role="dialog" aria-modal="true" aria-label="Enlarged Sensory Garden image" aria-hidden="true">
+    <button class="sensory-lightbox-close" type="button" aria-label="Close enlarged image">&times;</button>
+    <img class="sensory-lightbox-image" src="" alt="" />
+  </div>
+
+  <script>
+    (() => {
+      const gallery = document.querySelector('.sensory-hero-gallery');
+      if (!gallery) return;
+
+      let isDragging = false;
+      let didDrag = false;
+      let dragStartX = 0;
+      let scrollStartX = 0;
+
+      gallery.addEventListener('pointerdown', (event) => {
+        if (event.pointerType === 'mouse' && event.button !== 0) return;
+        isDragging = true;
+        didDrag = false;
+        dragStartX = event.clientX;
+        scrollStartX = gallery.scrollLeft;
+        gallery.classList.add('is-dragging');
+        gallery.setPointerCapture(event.pointerId);
+      });
+
+      gallery.addEventListener('pointermove', (event) => {
+        if (!isDragging) return;
+        const distance = event.clientX - dragStartX;
+        if (Math.abs(distance) > 5) didDrag = true;
+        gallery.scrollLeft = scrollStartX - distance;
+      });
+
+      const endDragging = () => {
+        isDragging = false;
+        gallery.classList.remove('is-dragging');
+      };
+
+      gallery.addEventListener('pointerup', endDragging);
+      gallery.addEventListener('pointercancel', endDragging);
+
+      const progressFill = document.querySelector('.sensory-hero-gallery-progress-fill');
+      const updateProgress = () => {
+        const maxScroll = gallery.scrollWidth - gallery.clientWidth;
+        const progress = maxScroll > 0
+          ? Math.min(1, Math.max(0, gallery.scrollLeft / maxScroll))
+          : 0;
+        progressFill.style.width = `${Math.round(progress * 100)}%`;
+      };
+
+      gallery.addEventListener('scroll', updateProgress, { passive: true });
+      gallery.querySelectorAll('img').forEach((image) => {
+        image.addEventListener('load', updateProgress, { once: true });
+      });
+      window.addEventListener('resize', updateProgress);
+      updateProgress();
+
+      const scrollGallery = (direction) => {
+        gallery.scrollBy({
+          left: direction * gallery.clientWidth * 0.65,
+          behavior: 'smooth'
+        });
+      };
+
+      document.querySelector('.sensory-hero-gallery-prev').addEventListener('click', () => scrollGallery(-1));
+      document.querySelector('.sensory-hero-gallery-next').addEventListener('click', () => scrollGallery(1));
+
+      const lightbox = document.querySelector('.sensory-lightbox');
+      const lightboxImage = lightbox.querySelector('.sensory-lightbox-image');
+      const closeButton = lightbox.querySelector('.sensory-lightbox-close');
+      let lastLink = null;
+
+      const closeLightbox = () => {
+        if (!lightbox.classList.contains('is-open')) return;
+        lightbox.classList.remove('is-open');
+        lightbox.setAttribute('aria-hidden', 'true');
+        document.body.classList.remove('sensory-lightbox-open');
+        lightboxImage.removeAttribute('src');
+        lightboxImage.removeAttribute('alt');
+        if (lastLink) lastLink.focus();
+      };
+
+      gallery.querySelectorAll('.sensory-hero-gallery-link').forEach((link) => {
+        link.addEventListener('click', (event) => {
+          event.preventDefault();
+          if (didDrag) {
+            didDrag = false;
+            return;
+          }
+          lastLink = link;
+          const image = link.querySelector('img');
+          lightboxImage.src = link.href;
+          lightboxImage.alt = image.alt;
+          lightbox.classList.add('is-open');
+          lightbox.setAttribute('aria-hidden', 'false');
+          document.body.classList.add('sensory-lightbox-open');
+          closeButton.focus();
+        });
+      });
+
+      closeButton.addEventListener('click', closeLightbox);
+      lightbox.addEventListener('click', (event) => {
+        if (event.target === lightbox) closeLightbox();
+      });
+      document.addEventListener('keydown', (event) => {
+        if (event.key === 'Escape') closeLightbox();
+      });
+    })();
+  </script>
+</body>
+
+</html>
